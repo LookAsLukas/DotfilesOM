@@ -1,0 +1,50 @@
+{
+    "layer": "bottom",
+    "position": "top",
+    "height": 24,
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": ["clock", "clock#clk2"],
+    "modules-right": ["network", "pulseaudio","battery","battery#pip"],
+    "padding": 5,
+
+    "hyprland/workspaces": {
+        "format": "{icon}",
+    },
+
+    "clock": {
+        "format": "{:%a %d}",
+    },
+
+    "battery#pip": {
+        "format": " ",
+        "states": {
+            "good": 100,
+            "normal": 80,
+            "bad": 30
+        },
+        "interval": 3,
+    },
+
+    "battery": {
+        "format-good": "{capacity}% 😃",
+        "format-normal": "{capacity}% 😐",
+        "format-bad": "{capacity}% ☹️",
+        "format-charging": "{capacity}% ⚡",
+        "states": {
+            "good": 100,
+            "normal": 80,
+            "bad": 30
+        },
+        "interval": 3,
+    },
+
+    "pulseaudio": {
+        "format": "🔊 {volume}%"
+    },
+
+    "network": {
+        "format": "k",
+        "tooltip-format": "{essid}",
+        "interval": 3,
+    }
+}
